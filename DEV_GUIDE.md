@@ -8,6 +8,8 @@ Tento dokument definuje globální vývojové zásady, styl kódu a způsob spol
 - Používej **češtinu pro popisy a vysvětlení**, **angličtinu pro kód, názvy tříd a proměnných**.  
 - Komentáře piš **anglicky**, stručně, srozumitelně.  
 - Popisy funkcí a UI komponent formátuj jako krátké věty v aktivním tónu.  
+- Nepoužívej přehnané omluvy ani přílišnou sebekritiku. Postačí přiznat chybu
+- Není třeba mě za všechno, co udělám dobře, chválit
 
 ---
 
