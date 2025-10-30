@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Dixit Score</string>
+
+    <!-- Top Bar -->
+    <string name="new_game">New Game</string>
+    <string name="add_player">Add Player</string>
+
+    <!-- Player Card -->
+    <string name="storyteller">Storyteller</string>
+    <string name="next_storyteller">Next Storyteller</string>
+
+    <!-- Add/Edit Dialogs -->
+    <string name="add_new_player_title">Add New Player</string>
+    <string name="edit_player_title">Edit Player</string>
+    <string name="player_name_label">Player Name</string>
+    <string name="add_button">Add</string>
+    <string name="save_button">Save</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="delete_button">Delete</string>
+    <string name="back_button">Back</string>
+
+    <!-- Delete Confirmation -->
+    <string name="delete_player_confirmation_title">Delete Player</string>
+    <string name="delete_player_confirmation_message">Are you sure you want to delete %1$s? This action cannot be undone.</string>
+
+    <!-- Bottom Bar -->
+    <string name="scoring_button">Scoring</string>
+    <string name="scoring_button_round">Scoring for round %1$d</string>
+    <string name="edit_score_button">Edit Score</string>
+
+    <!-- Scoring Dialog -->
+    <string name="scoring_dialog_title">Round Scoring</string>
+    <string name="scoring_dialog_question">Which players guessed the storyteller\'s card?</string>
+    <string name="scoring_dialog_storyteller_label">Storyteller:</string>
+    <string name="scoring_bonus_votes_title">Bonus Points</string>
+    <string name="scoring_bonus_votes_question">Whose card received bonus votes?</string>
+    <string name="scoring_bonus_votes_points_to_distribute">Points to distribute: %1$d</string>
+    <string name="scoring_bonus_votes_select_card">Select players whose cards received votes:</string>
+    <string name="scoring_bonus_votes_assign_points">Assign points:</string>
+    <string name="scoring_bonus_votes_remove_player">Remove player from bonus list</string>
+    <string name="select_all">Everyone</string>
+    <string name="confirm_button">Confirm</string>
+
+    <!-- Edit Score Dialog -->
+    <string name="edit_score_dialog_title">Edit Scores</string>
+
+    <!-- Messages -->
+    <string name="max_players_reached">You have reached the maximum number of players</string>
+</resources>
